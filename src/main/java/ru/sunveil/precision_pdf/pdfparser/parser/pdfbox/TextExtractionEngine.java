@@ -75,6 +75,7 @@ public class TextExtractionEngine extends PDFTextStripper {
 
         int i = 0;
         for (PDPage page: document.getPages()) {
+            i++;
             currentPageNumber = i + 1;
             PDRectangle pageSize = page.getMediaBox();
             pageHeight = pageSize.getHeight();
